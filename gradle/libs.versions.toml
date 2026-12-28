@@ -21,6 +21,7 @@ activity = "androidx.activity:activity-compose:1.10.1"
 bom = "androidx.compose:compose-bom:2025.05.00"
 ui = { module = "androidx.compose.ui:ui" }
 foundation = { module = "androidx.compose.foundation:foundation" }
+animation = { module = "androidx.compose.animation:animation" }
 material = { module = "androidx.compose.material3:material3" }
 tooling = { module = "androidx.compose.ui:ui-tooling" }
 navigation = "androidx.navigation:navigation-compose:2.8.9"
@@ -38,4 +39,3 @@ coil-video = { module = "io.coil-kt.coil3:coil-video", version.ref = "coil" }
 coroutines-android = "org.jetbrains.kotlinx:kotlinx-coroutines-android:1.10.2"
 coroutines-tasks = "org.jetbrains.kotlinx:kotlinx-coroutines-play-services:1.10.2"
 segmentation = "com.google.android.gms:play-services-mlkit-subject-segmentation:16.0.0-beta1"
-webp = "com.github.penfeizhou.android.animation:awebpencoder:2.28.0"
